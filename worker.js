@@ -1,7 +1,14 @@
-// Pages, pictures and styles are served directly by Cloudflare. Only films come through here:
+// Pages, pictures and styles are served directly by Cloudflare. Only two things come through here.
+// Google's ownership file must answer at its exact .html address, which Cloudflare would redirect.
+// Films:
 // Safari needs a film in parts (HTTP 206), and Cloudflare's file hosting sends only whole files.
 export default {
   async fetch(request, env) {
+    const url = new URL(request.url);
+    if (url.pathname.startsWith('/google')) {
+      url.pathname = url.pathname.replace(/\.html$/, '');
+      return env.ASSETS.fetch(new Request(url, request));
+    }
     const range = request.headers.get('Range');
     const headers = new Headers(request.headers);
     headers.delete('Range');
