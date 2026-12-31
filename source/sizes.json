@@ -1,0 +1,798 @@
+{
+"assets/case-studies/calvary/calvary-clinic-schedule.webp": [
+874,
+582
+],
+"assets/case-studies/calvary/calvary-community-calendar.webp": [
+875,
+514
+],
+"assets/case-studies/calvary/calvary-screening-welfare.webp": [
+871,
+600
+],
+"assets/case-studies/calvary/calvary-seasonal.webp": [
+874,
+337
+],
+"assets/case-studies/calvary/calvary-services-campaign.webp": [
+866,
+568
+],
+"assets/case-studies/community-management/jade-channel.webp": [
+540,
+1206
+],
+"assets/case-studies/community-management/nespak-insights.webp": [
+540,
+1206
+],
+"assets/case-studies/community-management/nespak-milestone.webp": [
+1080,
+426
+],
+"assets/case-studies/community-management/netpay-channel.webp": [
+540,
+1206
+],
+"assets/case-studies/endwave/billing-card.webp": [
+1000,
+829
+],
+"assets/case-studies/endwave/bulk-sms-card.webp": [
+728,
+954
+],
+"assets/case-studies/endwave/call-centre-card.webp": [
+1000,
+801
+],
+"assets/case-studies/endwave/capacity-page.webp": [
+1208,
+863
+],
+"assets/case-studies/endwave/full-homepage.webp": [
+1100,
+5759
+],
+"assets/case-studies/endwave/homepage-hero.webp": [
+1381,
+872
+],
+"assets/case-studies/endwave/mobile-views.webp": [
+1300,
+863
+],
+"assets/case-studies/endwave/network-map.webp": [
+878,
+1110
+],
+"assets/case-studies/endwave/products-menu.webp": [
+963,
+678
+],
+"assets/case-studies/endwave/request-form.webp": [
+1226,
+817
+],
+"assets/case-studies/endwave/wholesale-card.webp": [
+800,
+938
+],
+"assets/case-studies/jade-launches/jade-launch-cover.webp": [
+1080,
+640
+],
+"assets/case-studies/jade-launches/netpay-s1-hotspot-checkout-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jade-launches/netpay-s2-pricing-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jade-launches/netpay-s3-local-payments-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jade-launches/netpay-s4-automation-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jade-launches/netpay-s5-launch-in-days-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jade-launches/planethost-mg1-brand-hero-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jade-launches/planethost-mg2-domain-search-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jade-launches/planethost-mg3-hosting-plans-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jade-launches/planethost-mg4-business-email-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jade-launches/planethost-mg5-get-online-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jade-launches/planetpos-mg1-brand-hero-16x9-poster.webp": [
+1280,
+720
+],
+"assets/case-studies/jade-launches/planetpos-mg1-brand-hero-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jade-launches/planetpos-mg2-mpesa-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jade-launches/planetpos-mg3-works-offline-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jade-launches/planetpos-mg4-first-sale-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jade-launches/tikosasa-intro-16x9-poster.webp": [
+1280,
+720
+],
+"assets/case-studies/jade-launches/tikosasa-s2-book-with-mpesa-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jade-launches/tikosasa-s3-live-in-5-minutes-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jade-launches/tikosasa-s4-sales-roll-in-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jade-launches/tikosasa-s5-buy-safe-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jade/jade-social-bulk-cctv.webp": [
+437,
+857
+],
+"assets/case-studies/jade/jade-social-portfolio.webp": [
+451,
+657
+],
+"assets/case-studies/jade/jade-social-pos-hosting.webp": [
+448,
+636
+],
+"assets/case-studies/jishikie-254/instagram-content-grid.webp": [
+540,
+1206
+],
+"assets/case-studies/jishikie-254/instagram-content-refresh.webp": [
+540,
+1206
+],
+"assets/case-studies/jishikie-254/instagram-profile.webp": [
+540,
+1206
+],
+"assets/case-studies/jishikie-254/tiktok-content-growth.webp": [
+716,
+1600
+],
+"assets/case-studies/jishikie-254/tiktok-content-launch.webp": [
+716,
+1600
+],
+"assets/case-studies/jishikie-254/tiktok-profile.webp": [
+716,
+1600
+],
+"assets/case-studies/jishikie-event/branded-photo-frame.webp": [
+960,
+1280
+],
+"assets/case-studies/jishikie-event/community-photo-moment.webp": [
+918,
+1224
+],
+"assets/case-studies/jishikie-event/event-guests-frame.webp": [
+960,
+1280
+],
+"assets/case-studies/jishikie-event/event-guests.webp": [
+960,
+1280
+],
+"assets/case-studies/jishikie-event/event-team-frame.webp": [
+918,
+1224
+],
+"assets/case-studies/jishikie-event/outdoor-activation.webp": [
+867,
+1156
+],
+"assets/case-studies/jishikie-event/site-visit-ambassador.webp": [
+960,
+1280
+],
+"assets/case-studies/jishikie-event/site-visit-team.webp": [
+960,
+1280
+],
+"assets/case-studies/jishikie-event/title-deed-moment.webp": [
+960,
+1280
+],
+"assets/case-studies/jishikie-social/jishikie-cover.webp": [
+1280,
+762
+],
+"assets/case-studies/jishikie-social/jishikie-hits-1.webp": [
+1280,
+603
+],
+"assets/case-studies/jishikie-social/jishikie-hits-2.webp": [
+1280,
+579
+],
+"assets/case-studies/jishikie-social/jishikie-host-quarter-acre-waiting-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jishikie-social/jishikie-ig-campaigns.webp": [
+1280,
+788
+],
+"assets/case-studies/jishikie-social/jishikie-ig-feed-answers.webp": [
+1280,
+784
+],
+"assets/case-studies/jishikie-social/jishikie-proof-instagram-profile.webp": [
+960,
+675
+],
+"assets/case-studies/jishikie-social/jishikie-proof-tiktok-profile.webp": [
+1280,
+1095
+],
+"assets/case-studies/jishikie-social/jishikie-proof-tiktok-studio.webp": [
+1280,
+684
+],
+"assets/case-studies/jishikie-social/jishikie-reel-all-aboard-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jishikie-social/jishikie-reel-handover-day-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jishikie-social/jishikie-reel-morning-pep-talk-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jishikie-social/jishikie-reel-new-landowners-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jishikie-social/jishikie-reel-on-site-briefing-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jishikie-social/jishikie-reel-road-to-najile-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jishikie-social/jishikie-reel-site-day-starts-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jishikie-social/jishikie-reel-your-turn-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jishikie-social/jishikie-scheduler-1.webp": [
+1280,
+708
+],
+"assets/case-studies/jishikie-social/jishikie-scheduler-2.webp": [
+1280,
+637
+],
+"assets/case-studies/jishikie-social/jishikie-suswa-01-teaser.webp": [
+1080,
+1350
+],
+"assets/case-studies/jishikie-social/jishikie-suswa-02-we-are.webp": [
+1080,
+1350
+],
+"assets/case-studies/jishikie-social/jishikie-suswa-03-offer.webp": [
+1080,
+1350
+],
+"assets/case-studies/jishikie-social/jishikie-suswa-04-one-acre.webp": [
+1080,
+1350
+],
+"assets/case-studies/jishikie-social/jishikie-suswa-05-square.webp": [
+1080,
+1080
+],
+"assets/case-studies/jishikie-social/jishikie-suswa-06-story.webp": [
+759,
+1350
+],
+"assets/case-studies/jishikie-social/jishikie-suswa-07-story-mist.webp": [
+759,
+1350
+],
+"assets/case-studies/jishikie-social/jishikie-suswa-08-seven-days.webp": [
+1080,
+1350
+],
+"assets/case-studies/jishikie-social/jishikie-suswa-09-three-days.webp": [
+1080,
+1350
+],
+"assets/case-studies/jishikie-social/jishikie-suswa-10-one-day.webp": [
+1080,
+1350
+],
+"assets/case-studies/jishikie-social/jishikie-suswa-11-road-signs.webp": [
+1080,
+1350
+],
+"assets/case-studies/jishikie-social/jishikie-suswa-12-twende-site.webp": [
+1080,
+1350
+],
+"assets/case-studies/jishikie-social/jishikie-suswa-site-visit-vo-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jishikie-social/jishikie-v0-logo-reveal-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jishikie-social/jishikie-v1-seven-land-terms-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jishikie-social/jishikie-v2-seller-test-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jishikie-social/jishikie-v3-brand-manifesto-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jishikie-social/jishikie-v4-brand-identity-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jishikie-social/jishikie-v5-location-49km-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jishikie-social/jishikie-v6-beacon-explainer-poster.webp": [
+540,
+960
+],
+"assets/case-studies/jishikie-social/jishikie-v7-search-explainer-poster.webp": [
+540,
+960
+],
+"assets/case-studies/mindflow/mindflow-campaign-cover.webp": [
+444,
+665
+],
+"assets/case-studies/mindflow/mindflow-habits-campaign.webp": [
+430,
+454
+],
+"assets/case-studies/mindflow/mindflow-wellness-campaign.webp": [
+440,
+645
+],
+"assets/case-studies/new-portfolios/before-after.webp": [
+1300,
+1235
+],
+"assets/case-studies/new-portfolios/cover.webp": [
+1300,
+1017
+],
+"assets/case-studies/new-portfolios/edgar.webp": [
+1300,
+854
+],
+"assets/case-studies/new-portfolios/feedback.webp": [
+1300,
+1374
+],
+"assets/case-studies/new-portfolios/film-poster-portrait.webp": [
+720,
+1280
+],
+"assets/case-studies/new-portfolios/film-poster.webp": [
+1280,
+720
+],
+"assets/case-studies/new-portfolios/hannah.webp": [
+1300,
+854
+],
+"assets/case-studies/new-portfolios/haskins.webp": [
+1300,
+854
+],
+"assets/case-studies/new-portfolios/lucy.webp": [
+1300,
+854
+],
+"assets/case-studies/new-portfolios/objectives.webp": [
+1300,
+891
+],
+"assets/case-studies/new-portfolios/palettes.webp": [
+1300,
+836
+],
+"assets/case-studies/new-portfolios/sheenaz.webp": [
+1300,
+854
+],
+"assets/case-studies/new-portfolios/six-more.webp": [
+1300,
+1393
+],
+"assets/case-studies/new-portfolios/vyonna.webp": [
+1300,
+854
+],
+"assets/case-studies/new-portfolios/wambui.webp": [
+1300,
+854
+],
+"assets/case-studies/omaya/omaya-conversion-campaign.webp": [
+595,
+601
+],
+"assets/case-studies/omaya/omaya-crypto-learning.webp": [
+588,
+660
+],
+"assets/case-studies/omaya/omaya-education-campaign.webp": [
+584,
+659
+],
+"assets/case-studies/omaya/omaya-localised-campaign.webp": [
+599,
+557
+],
+"assets/case-studies/omaya/omaya-project-cover.webp": [
+591,
+599
+],
+"assets/case-studies/omaya/omaya-trust-content.webp": [
+597,
+649
+],
+"assets/case-studies/pinnacle-roofing/pinnacle-billboard.webp": [
+1675,
+644
+],
+"assets/case-studies/pinnacle-roofing/pinnacle-campaign-one.webp": [
+875,
+658
+],
+"assets/case-studies/pinnacle-roofing/pinnacle-campaign-two.webp": [
+877,
+342
+],
+"assets/case-studies/pinnacle-roofing/pinnacle-logo.webp": [
+1074,
+594
+],
+"assets/case-studies/pinnacle-roofing/pinnacle-product-campaign.webp": [
+877,
+666
+],
+"assets/case-studies/pinnacle-roofing/pinnacle-restoration-campaign.webp": [
+878,
+680
+],
+"assets/case-studies/pinnacle-roofing/pinnacle-trust-campaign.webp": [
+874,
+658
+],
+"assets/case-studies/planetchat/planetchat-cover.webp": [
+1280,
+720
+],
+"assets/case-studies/planetchat/planetchat-intro-16x9-poster.webp": [
+1280,
+720
+],
+"assets/case-studies/planetchat/planetchat-intro-9x16-poster.webp": [
+540,
+960
+],
+"assets/case-studies/planetchat/planetchat-post-01-api.webp": [
+1080,
+1350
+],
+"assets/case-studies/planetchat/planetchat-post-02-setup.webp": [
+1080,
+1350
+],
+"assets/case-studies/planetchat/planetchat-post-03-campaigns.webp": [
+1080,
+1350
+],
+"assets/case-studies/planetchat/planetchat-post-04-team-inbox.webp": [
+1080,
+1350
+],
+"assets/case-studies/planetchat/planetchat-post-05-number-health.webp": [
+1080,
+1350
+],
+"assets/case-studies/planetchat/planetchat-post-06-pricing.webp": [
+1080,
+1350
+],
+"assets/case-studies/planetchat/planetchat-post-07-fine-print.webp": [
+1080,
+1350
+],
+"assets/case-studies/planetchat/planetchat-post-08-webhooks.webp": [
+1080,
+1350
+],
+"assets/case-studies/planetchat/planetchat-post-09-blue-ticks.webp": [
+1080,
+1350
+],
+"assets/case-studies/planetchat/planetchat-post-10-auto-reply.webp": [
+1080,
+1350
+],
+"assets/case-studies/planetchat/planetchat-post-11-phone-six.webp": [
+1080,
+1350
+],
+"assets/case-studies/planetchat/planetchat-post-12-pov-four-phones.webp": [
+1080,
+1350
+],
+"assets/case-studies/planetchat/planetchat-post-13-never-sleeps.webp": [
+1080,
+1350
+],
+"assets/case-studies/planetchat/planetchat-post-14-five-phones.webp": [
+1080,
+1350
+],
+"assets/case-studies/planetchat/planetchat-post-15-level-up.webp": [
+1080,
+1350
+],
+"assets/case-studies/planetchat/planetchat-post-16-bubbly.webp": [
+1080,
+1350
+],
+"assets/case-studies/tech-connect/tcf-photo-group.webp": [
+1200,
+799
+],
+"assets/case-studies/tech-connect/tcf-photo-guests.webp": [
+459,
+469
+],
+"assets/case-studies/tech-connect/tcf-photo-speaker.webp": [
+459,
+469
+],
+"assets/case-studies/tech-connect/tcf-photo-venue.webp": [
+459,
+469
+],
+"assets/case-studies/tech-connect/tcf-poster-audience.webp": [
+900,
+1125
+],
+"assets/case-studies/tech-connect/tcf-poster-expect.webp": [
+900,
+1125
+],
+"assets/case-studies/tech-connect/tcf-poster-main.webp": [
+900,
+1125
+],
+"assets/case-studies/tech-connect/tcf-poster-registration.webp": [
+900,
+1125
+],
+"assets/case-studies/tech-connect/tcf-poster-sponsors.webp": [
+900,
+1125
+],
+"assets/case-studies/tech-connect/tcf-poster-ticketing.webp": [
+900,
+1125
+],
+"assets/case-studies/tech-connect/tcf-soldout-day1-extra.webp": [
+1040,
+524
+],
+"assets/case-studies/tech-connect/tcf-soldout-day1.webp": [
+1040,
+528
+],
+"assets/case-studies/tech-connect/tcf-soldout-day2.webp": [
+1040,
+524
+],
+"assets/case-studies/ultralinks/ultralinks-brand-world.webp": [
+570,
+569
+],
+"assets/case-studies/ultralinks/ultralinks-campaign-network.webp": [
+567,
+523
+],
+"assets/case-studies/ultralinks/ultralinks-collateral.webp": [
+576,
+354
+],
+"assets/case-studies/ultralinks/ultralinks-digital-campaign.webp": [
+557,
+368
+],
+"assets/case-studies/ultralinks/ultralinks-hotspot-flyer.webp": [
+524,
+384
+],
+"assets/case-studies/ultralinks/ultralinks-lanyard.webp": [
+558,
+358
+],
+"assets/case-studies/vituit-campaigns/vituit-cover.webp": [
+702,
+439
+],
+"assets/case-studies/vituit-campaigns/vituit-proof-tiktok-notice.webp": [
+1280,
+733
+],
+"assets/case-studies/vituit-campaigns/vituit-proof-tiktok-profile.webp": [
+1280,
+760
+],
+"assets/case-studies/vituit-campaigns/vituit-proof-tiktok-top-videos.webp": [
+1280,
+568
+],
+"assets/case-studies/vituit-campaigns/vituit-set-banter-fraud.webp": [
+701,
+810
+],
+"assets/case-studies/vituit-campaigns/vituit-set-education.webp": [
+702,
+575
+],
+"assets/case-studies/vituit-campaigns/vituit-set-engagement.webp": [
+350,
+491
+],
+"assets/case-studies/vituit-campaigns/vituit-set-pricing-routers.webp": [
+695,
+690
+],
+"assets/case-studies/vituit-campaigns/vituit-set-products.webp": [
+698,
+434
+],
+"assets/case-studies/vituit-campaigns/vituit-set-wholesale-capacity.webp": [
+705,
+616
+],
+"assets/case-studies/vituit/vituit-brand-campaign.webp": [
+583,
+478
+],
+"assets/case-studies/vituit/vituit-consultancy-campaign.webp": [
+576,
+532
+],
+"assets/case-studies/vituit/vituit-new-week.webp": [
+575,
+617
+],
+"assets/case-studies/vituit/vituit-product-range.webp": [
+580,
+360
+],
+"assets/case-studies/vituit/vituit-trivia.webp": [
+574,
+603
+],
+"assets/case-studies/vituit/vituit-trust-community.webp": [
+580,
+680
+],
+"assets/case-studies/wakanet/wakanet-facebook.webp": [
+540,
+1206
+],
+"assets/case-studies/wakanet/wakanet-instagram-grid.webp": [
+540,
+1206
+],
+"assets/case-studies/wakanet/wakanet-instagram-profile.webp": [
+540,
+1206
+],
+"assets/case-studies/wakanet/wakanet-tiktok.webp": [
+540,
+1206
+],
+"assets/case-studies/wakanet/wakanet-website.webp": [
+1888,
+894
+],
+"assets/case-studies/xianwei/xianwei-cover.webp": [
+552,
+367
+],
+"assets/case-studies/xianwei/xianwei-networking-campaign.webp": [
+593,
+566
+],
+"assets/case-studies/xianwei/xianwei-service-portfolio.webp": [
+595,
+534
+],
+"assets/case-studies/xianwei/xianwei-weekly-content.webp": [
+588,
+430
+],
+"assets/collage/city.webp": [
+2400,
+1200
+],
+"assets/collage/megaphone.webp": [
+1800,
+1016
+],
+"assets/collage/phone.webp": [
+2400,
+1200
+],
+"assets/collage/pinnacle-cover.webp": [
+750,
+530
+],
+"assets/collage/stairs.webp": [
+2400,
+1200
+],
+"assets/collage/tv.webp": [
+2400,
+1200
+]
+}
