@@ -2,7 +2,7 @@
 
 - `site/` the finished website. Cloudflare serves this folder.
 - `source/` what the pages are made from: `cases.js` project text, `parts.js` longer page content, `build.js` layouts, `static/` styles and script.
-- `worker.js` sends films in parts so they play in Safari. `wrangler.jsonc` is the Cloudflare setup.
+- `worker.js` emails enquiries to info@ (Cloudflare Email Sending, from forms.ateidevops.co.ke) and sends films in parts so they play in Safari. `wrangler.jsonc` is the Cloudflare setup.
 
 ## Change something
 
