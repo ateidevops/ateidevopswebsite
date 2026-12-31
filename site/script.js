@@ -68,12 +68,14 @@ function init() {
       const form = e.target, send = $('#send'), status = $('#status');
       send.disabled = true; send.textContent = 'Sending your brief…'; status.textContent = '';
       try {
-        const r = await fetch('https://formsubmit.co/ajax/info@ateidevops.co.ke', { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
-        if (!r.ok) throw 0;
+        const r = await fetch('https://formsubmit.co/ajax/info@ateidevops.co.ke', { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form), signal: AbortSignal.timeout(20000) });
+        if (!r.ok || String((await r.json()).success) !== 'true') throw 0;
         form.reset();
         status.textContent = 'Sent. We’ll be in touch within 24 hours.';
       } catch {
-        status.textContent = 'Your brief didn’t send. Try again, or email it to info@ateidevops.co.ke.';
+        /* The form service is down: hand over the same brief, already written, by WhatsApp or email. */
+        const d = new FormData(form), text = encodeURIComponent(['name', 'email', 'phone', 'service', 'message'].filter(k => d.get(k)).map(k => k[0].toUpperCase() + k.slice(1) + ': ' + d.get(k)).join('\n'));
+        status.innerHTML = `Our form is having trouble. Your brief is ready to go another way: <a href="https://wa.me/254795203468?text=${text}" target="_blank" rel="noreferrer">send it on WhatsApp</a> or <a href="mailto:info@ateidevops.co.ke?subject=New%20project%20enquiry&body=${text}">send it by email</a>.`;
       }
       send.disabled = false; send.textContent = 'Send your brief';
     };
