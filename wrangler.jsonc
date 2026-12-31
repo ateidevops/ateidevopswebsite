@@ -1,6 +1,7 @@
 {
-  "name": "ateidevops",
+  "name": "ateidevopswebsite",
   "main": "worker.js",
+  "workers_dev": true,
   "compatibility_date": "2026-12-17",
   "assets": {
     "directory": "./site",

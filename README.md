@@ -11,7 +11,7 @@ After adding pictures to `site/assets`, run `python3 source/images.py site` firs
 
 ## Cloudflare
 
-Workers & Pages, Create, import this repository. Keep the name `ateidevops`, leave the build command empty, and use `npx wrangler deploy` as the deploy command. Every push to `main` then goes live.
+Workers & Pages, Create, import this repository. Keep the name `ateidevopswebsite`, leave the build command empty, and use `npx wrangler deploy` as the deploy command. Every push to `main` then goes live.
 
 ## Search
 
