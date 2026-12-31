@@ -3,6 +3,7 @@
   "main": "worker.js",
   "workers_dev": true,
   "routes": [
+    { "pattern": "ateidevops.co.ke", "zone_name": "ateidevops.co.ke", "custom_domain": true },
     { "pattern": "www.ateidevops.co.ke", "zone_name": "ateidevops.co.ke", "custom_domain": true }
   ],
   "compatibility_date": "2026-12-17",
